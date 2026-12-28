@@ -1,6 +1,6 @@
 # 📺 YouTube Revenue Prediction
 
-A Machine Learning web application that predicts YouTube ad revenue based on video performance metrics such as views, likes, comments, watch time, subscribers, category, device type, and country.
+A Ridge regression web application that predicts YouTube ad revenue based on video performance metrics such as views, likes, comments, watch time, subscribers, category, device type, and country.
 
 ## 🚀 Live Demo
 
@@ -12,7 +12,7 @@ https://youtube-revenue-prediction-9nmqwqskj5yrzazauxudpj.streamlit.app/
 * Interactive Streamlit Dashboard
 * Real-Time Predictions
 * Feature Engineering
-* Machine Learning Regression Model
+* Ridge regression model
 * Cloud Deployment using Streamlit Cloud
 
 ## 🛠️ Tech Stack
